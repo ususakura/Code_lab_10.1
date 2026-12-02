@@ -16,11 +16,6 @@ public class ChaserController : MonoBehaviour
            RandomPosition();
        }
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
 
     // Update is called once per frame
     void Update()
@@ -35,7 +30,7 @@ public class ChaserController : MonoBehaviour
         {
             isChasing = false;
             RandomPosition();
-    }
+         }
         
         if (isChasing)
         {

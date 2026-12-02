@@ -30,7 +30,6 @@ public class PlayerController : MonoBehaviour
         downButton = InputSystem.actions.FindAction("Down");
         leftButton = InputSystem.actions.FindAction("Left");
         rightButton = InputSystem.actions.FindAction("Right");
-
         
     }
 
@@ -59,8 +58,6 @@ public class PlayerController : MonoBehaviour
         clampedPosition.x = Mathf.Clamp(clampedPosition.x, -8f, 8f);
         clampedPosition.y = Mathf.Clamp(clampedPosition.y, -4.5f, 4.5f);
         transform.position = clampedPosition;   
-
-
     }
 
     void ResetPosition()
@@ -82,6 +79,8 @@ public class PlayerController : MonoBehaviour
         {
             hitSound.Play();
             speed = boostedSpeed;
+            other.gameObject.SetActive(false);
+            
         }
 
     }
